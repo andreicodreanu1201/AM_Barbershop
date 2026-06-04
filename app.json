@@ -1,5 +1,6 @@
 {
   "expo": {
+    "scheme": "am_barbershop",
     "name": "am_barbershop",
     "slug": "am_barbershop",
     "version": "1.0.0",
@@ -24,6 +25,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
